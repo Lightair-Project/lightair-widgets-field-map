@@ -1,0 +1,6 @@
+{
+ "description": "A campaign-map overlay set for strategy and tactics streams: dispatch alerts, radio-log chat, dispatch log, campaign-route goal, H-hour countdown, ticker, socials, objective checklist, turn and era counter, and map-marker chat votes.",
+ "links": {
+  "source": "https://github.com/Lightair-Project/lightair-widgets-field-map"
+ }
+}
