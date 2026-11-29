@@ -1,0 +1,94 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Vote the march",
+  "group": "Votes"
+ },
+ "voteA": {
+  "type": "text",
+  "label": "North option",
+  "value": "north",
+  "group": "Votes"
+ },
+ "voteB": {
+  "type": "text",
+  "label": "South option",
+  "value": "south",
+  "group": "Votes"
+ },
+ "armyLabel": {
+  "type": "textfield",
+  "label": "Army marker label",
+  "value": "Army\nat 4-C",
+  "group": "Votes"
+ },
+ "voteWord": {
+  "type": "text",
+  "label": "Vote unit word",
+  "value": "votes",
+  "group": "Votes"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start new vote",
+  "group": "Votes"
+ },
+ "close": {
+  "type": "button",
+  "label": "Close vote",
+  "group": "Votes"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Clear votes",
+  "group": "Votes"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

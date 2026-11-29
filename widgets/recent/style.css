@@ -1,0 +1,117 @@
+@font-face{font-family:'Stardos Stencil';src:url(fonts/stardos-stencil-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+@font-face{font-family:'IBM Plex Sans Condensed';src:url(fonts/ibm-plex-sans-condensed-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'IBM Plex Sans Condensed';src:url(fonts/ibm-plex-sans-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'IBM Plex Sans Condensed';src:url(fonts/ibm-plex-sans-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Field Map: campaign map plates, contour lines, coordinate grid, Stardos Stencil & IBM Plex Sans Condensed. */
+:root {
+  --tint: 217,214,184;
+  --pl: 0.92;
+  --ac: #a33521;
+  --k: 1;
+}
+html, body { width: 100%; height: 100%; }
+.fm {
+  font-family: 'IBM Plex Sans Condensed', sans-serif;
+  color: #20241c;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+.st {
+  font-family: 'Stardos Stencil', serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+.mp {
+  background:
+    linear-gradient(rgba(50,60,35,.1) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(90deg, rgba(50,60,35,.1) 1px, transparent 1px) 0 0 / 32px 32px,
+    repeating-radial-gradient(circle at 86% 18%, transparent 0 16px, rgba(50,60,35,.13) 16px 17.5px),
+    rgba(var(--tint), var(--pl));
+  box-shadow:
+    inset 0 0 0 3px #20241c,
+    inset 0 0 0 7px rgba(var(--tint), var(--pl)),
+    inset 0 0 0 8px #20241c;
+}
+.lab {
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  font-size: 18px;
+  color: #4a5236;
+}
+.nogl .gl { display: none; }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Field Map recent events (dispatch log). */
+@keyframes inRow {
+  from { transform: translateX(16px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.rc {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  padding: 20px 28px 14px;
+}
+.hdr {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #20241c;
+  flex: none;
+}
+.hdr .st { font-size: 24px; }
+.rows { flex: 1; min-height: 0; overflow: hidden; }
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 48px;
+  border-bottom: 1px dotted #4a5236;
+}
+.row:last-child { border-bottom: 0; }
+.row.new { animation: inRow .25s ease-out both; }
+.row svg { flex: none; }
+.nm {
+  flex: 1;
+  min-width: 0;
+  font-size: calc(24px * var(--k));
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.dt {
+  flex: none;
+  font-size: calc(20px * var(--k));
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.empty {
+  display: none;
+  margin: auto 0;
+  text-align: center;
+  opacity: .75;
+}
+.rows:empty + .empty { display: block; }
+.reduce-motion .row.new { animation: none !important; }

@@ -1,0 +1,106 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "H-hour in",
+  "group": "Countdown"
+ },
+ "gridLabel": {
+  "type": "text",
+  "label": "Grid reference",
+  "value": "// C2",
+  "group": "Countdown"
+ },
+ "mode": {
+  "type": "dropdown",
+  "label": "Count",
+  "value": "length",
+  "options": {
+   "length": "For a length of time",
+   "until": "Until a time of day"
+  },
+  "group": "Countdown"
+ },
+ "minutes": {
+  "type": "number",
+  "label": "Minutes",
+  "value": 15,
+  "min": 1,
+  "max": 720,
+  "group": "Countdown"
+ },
+ "until": {
+  "type": "text",
+  "label": "Time of day (HH:MM)",
+  "value": "20:00",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When finished",
+  "value": "H-HOUR",
+  "group": "Countdown"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Countdown"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Countdown"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Countdown"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

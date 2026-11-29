@@ -1,0 +1,117 @@
+{
+ "showSub": {
+  "type": "checkbox",
+  "label": "Latest subscriber",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Latest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top donation",
+  "value": true,
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Ticker"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Subscriber tag",
+  "value": "Latest sub",
+  "group": "Labels"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Follower tag",
+  "value": "Latest follow",
+  "group": "Labels"
+ },
+ "topLabel": {
+  "type": "text",
+  "label": "Top donation tag",
+  "value": "Top supply",
+  "group": "Labels"
+ },
+ "cheerLabel": {
+  "type": "text",
+  "label": "Cheer tag",
+  "value": "Latest cheer",
+  "group": "Labels"
+ },
+ "emptyLabel": {
+  "type": "text",
+  "label": "Standby tag",
+  "value": "Standby",
+  "group": "Labels"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Standby line",
+  "value": "Awaiting dispatches",
+  "group": "Labels"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "duration": {
+  "type": "number",
+  "label": "Seconds on screen",
+  "value": 7,
+  "min": 2,
+  "max": 60,
+  "group": "Alerts"
+ },
+ "showMessage": {
+  "type": "checkbox",
+  "label": "Show their message",
+  "value": true,
+  "group": "Alerts"
+ },
+ "speak": {
+  "type": "checkbox",
+  "label": "Read paid messages aloud",
+  "value": false,
+  "group": "Alerts"
+ },
+ "volume": {
+  "type": "slider",
+  "label": "Volume",
+  "value": 60,
+  "min": 0,
+  "max": 100,
+  "step": 1,
+  "group": "Alerts"
+ },
+ "headerText": {
+  "type": "text",
+  "label": "Dispatch heading",
+  "value": "Field dispatch",
+  "group": "Alerts"
+ },
+ "fromLabel": {
+  "type": "text",
+  "label": "Sender label",
+  "value": "From",
+  "group": "Alerts"
+ },
+ "gridLabel": {
+  "type": "text",
+  "label": "Grid reference",
+  "value": "Grid 14-C",
+  "group": "Alerts"
+ },
+ "followEnabled": {
+  "type": "checkbox",
+  "label": "Follows",
+  "value": true,
+  "group": "Follows"
+ },
+ "followTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Recruit",
+  "group": "Follows"
+ },
+ "followText": {
+  "type": "text",
+  "label": "Line",
+  "value": "followed the channel",
+  "group": "Follows"
+ },
+ "followUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "follower",
+  "group": "Follows"
+ },
+ "followSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Follows"
+ },
+ "subEnabled": {
+  "type": "checkbox",
+  "label": "Subscriptions",
+  "value": true,
+  "group": "Subscriptions"
+ },
+ "subTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Reinforced",
+  "group": "Subscriptions"
+ },
+ "subText": {
+  "type": "text",
+  "label": "Line",
+  "value": "subscribed",
+  "group": "Subscriptions"
+ },
+ "subUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "in service",
+  "group": "Subscriptions"
+ },
+ "subSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Subscriptions"
+ },
+ "paidEnabled": {
+  "type": "checkbox",
+  "label": "Donations",
+  "value": true,
+  "group": "Donations"
+ },
+ "paidTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Supplies",
+  "group": "Donations"
+ },
+ "paidText": {
+  "type": "text",
+  "label": "Line",
+  "value": "sent a donation",
+  "group": "Donations"
+ },
+ "paidUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "delivered",
+  "group": "Donations"
+ },
+ "paidMin": {
+  "type": "number",
+  "label": "At least",
+  "value": 0,
+  "min": 0,
+  "group": "Donations"
+ },
+ "paidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Donations"
+ },
+ "cheerEnabled": {
+  "type": "checkbox",
+  "label": "Cheers",
+  "value": true,
+  "group": "Cheers"
+ },
+ "cheerTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Morale",
+  "group": "Cheers"
+ },
+ "cheerText": {
+  "type": "text",
+  "label": "Line",
+  "value": "cheered",
+  "group": "Cheers"
+ },
+ "cheerUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "bits",
+  "group": "Cheers"
+ },
+ "cheerMin": {
+  "type": "number",
+  "label": "At least (bits)",
+  "value": 0,
+  "min": 0,
+  "group": "Cheers"
+ },
+ "cheerSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Cheers"
+ },
+ "raidEnabled": {
+  "type": "checkbox",
+  "label": "Raids",
+  "value": true,
+  "group": "Raids"
+ },
+ "raidTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Allied force",
+  "group": "Raids"
+ },
+ "raidText": {
+  "type": "text",
+  "label": "Line",
+  "value": "is arriving with their crew",
+  "group": "Raids"
+ },
+ "raidUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "viewers",
+  "group": "Raids"
+ },
+ "raidSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Raids"
+ },
+ "redeemEnabled": {
+  "type": "checkbox",
+  "label": "Channel point redeems",
+  "value": true,
+  "group": "Redeems"
+ },
+ "redeemTag": {
+  "type": "text",
+  "label": "Stamp label",
+  "value": "Orders",
+  "group": "Redeems"
+ },
+ "redeemText": {
+  "type": "text",
+  "label": "Line",
+  "value": "redeemed {reward}",
+  "group": "Redeems"
+ },
+ "redeemUnit": {
+  "type": "text",
+  "label": "Stamp unit",
+  "value": "points",
+  "group": "Redeems"
+ },
+ "redeemSound": {
+  "type": "sound-input",
+  "label": "Sound",
+  "value": "",
+  "group": "Redeems"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

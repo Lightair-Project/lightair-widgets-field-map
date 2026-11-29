@@ -1,0 +1,125 @@
+{
+ "turnLabel": {
+  "type": "text",
+  "label": "Turn label",
+  "value": "Turn",
+  "group": "Counter"
+ },
+ "eraLabel": {
+  "type": "text",
+  "label": "Era label",
+  "value": "Era",
+  "group": "Counter"
+ },
+ "gridLabel": {
+  "type": "text",
+  "label": "Grid reference",
+  "value": "// B3",
+  "group": "Counter"
+ },
+ "startTurn": {
+  "type": "number",
+  "label": "Starting turn",
+  "value": 1,
+  "min": 0,
+  "group": "Counter"
+ },
+ "step": {
+  "type": "number",
+  "label": "Turns per press",
+  "value": 1,
+  "min": 1,
+  "group": "Counter"
+ },
+ "turnsPerEra": {
+  "type": "number",
+  "label": "Turns per era",
+  "value": 30,
+  "min": 1,
+  "max": 500,
+  "group": "Counter"
+ },
+ "eras": {
+  "type": "text",
+  "label": "Eras (commas between)",
+  "value": "Ancient era, Bronze era, Classical era, Medieval era, Industrial era, Modern era",
+  "group": "Counter"
+ },
+ "increment": {
+  "type": "button",
+  "label": "+ Next turn",
+  "value": "",
+  "group": "Counter"
+ },
+ "decrement": {
+  "type": "button",
+  "label": "− Previous turn",
+  "value": "",
+  "group": "Counter"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset turn",
+  "value": "",
+  "group": "Counter"
+ },
+ "nextEra": {
+  "type": "button",
+  "label": "Next era",
+  "value": "",
+  "group": "Counter"
+ },
+ "prevEra": {
+  "type": "button",
+  "label": "Previous era",
+  "value": "",
+  "group": "Counter"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

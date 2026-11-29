@@ -1,0 +1,88 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Dispatch log",
+  "group": "Recent"
+ },
+ "gridLabel": {
+  "type": "text",
+  "label": "Grid reference",
+  "value": "Grid 07-F",
+  "group": "Recent"
+ },
+ "kinds": {
+  "type": "dropdown",
+  "label": "Show",
+  "value": "all",
+  "options": {
+   "all": "Everything",
+   "money": "Donations and cheers",
+   "subs": "Subscriptions",
+   "follows": "Follows"
+  },
+  "group": "Recent"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Rows",
+  "value": 6,
+  "min": 1,
+  "max": 7,
+  "step": 1,
+  "group": "Recent"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty state",
+  "value": "No dispatches logged",
+  "group": "Recent"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

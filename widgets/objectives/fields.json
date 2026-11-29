@@ -1,0 +1,99 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Objectives",
+  "group": "Objectives"
+ },
+ "subtitle": {
+  "type": "text",
+  "label": "Subheading",
+  "value": "Turn 47",
+  "group": "Objectives"
+ },
+ "gridLabel": {
+  "type": "text",
+  "label": "Grid reference",
+  "value": "// D5",
+  "group": "Objectives"
+ },
+ "items": {
+  "type": "textfield",
+  "label": "Objectives ([x] done, [~] in progress, [ ] todo; optional | progress)",
+  "value": "[x] Secure the river crossing\n[x] Build a second granary\n[~] Scout the northern pass | 2/3\n[ ] Reach a population of 60 | 48/60\n[ ] Survive the winter siege",
+  "group": "Objectives"
+ },
+ "completeNext": {
+  "type": "button",
+  "label": "Complete next",
+  "group": "Objectives"
+ },
+ "progressNext": {
+  "type": "button",
+  "label": "Mark next in progress",
+  "group": "Objectives"
+ },
+ "undoLast": {
+  "type": "button",
+  "label": "Undo last completed",
+  "group": "Objectives"
+ },
+ "resetAll": {
+  "type": "button",
+  "label": "Reset list",
+  "group": "Objectives"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "Empty state",
+  "value": "No active orders",
+  "group": "Objectives"
+ },
+ "tint": {
+  "type": "dropdown",
+  "label": "Map tint",
+  "value": "field",
+  "options": {
+   "field": "Field",
+   "sea": "Sea",
+   "desert": "Desert"
+  },
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Accent",
+  "value": "#A33521",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 92,
+  "min": 30,
+  "max": 100,
+  "step": 2,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 140,
+  "step": 5,
+  "group": "Look"
+ },
+ "gridLabels": {
+  "type": "checkbox",
+  "label": "Grid labels",
+  "value": true,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
